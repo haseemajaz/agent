@@ -1,4 +1,4 @@
-export const TRUSTED_INSTALLER_ID = 'trusted-installer';
+import { maskDenyAskRules } from './deny-ask-rules.mjs'; export const TRUSTED_INSTALLER_ID = 'trusted-installer';
 
 export const VENDOR_INSTALL_HOSTS =
   '(?:astral\\.sh|sh\\.rustup\\.rs|bun\\.sh|cli\\.stripe\\.com|deno\\.land|get\\.docker\\.com|install\\.python-poetry\\.org|get\\.pnpm\\.io|ollama\\.com|claude\\.ai|foundry\\.paradigm\\.xyz|get\\.sdkman\\.io|starship\\.rs|tailscale\\.com|fly\\.io|pyenv\\.run|mise\\.run|get\\.volta\\.sh|nixos\\.org|install\\.determinate\\.systems|get\\.k3s\\.io|cursor\\.com\\/install\\b|dot\\.net|dotnet\\.microsoft\\.com\\/download\\/dotnet\\/scripts\\/|builds\\.dotnet\\.microsoft\\.com|dl\\.google\\.com\\/android\\/|sdk\\.cloud\\.google\\.com|awscli\\.amazonaws\\.com|developers\\.meta\\.com\\/horizon\\/|oculus\\.com\\/download_app\\/|raw\\.githubusercontent\\.com\\/(?:nvm-sh\\/nvm|ohmyzsh\\/ohmyzsh|helm\\/helm)\\/)';
