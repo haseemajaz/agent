@@ -348,7 +348,7 @@ function inPrintedHereString(text, index, line) {
   return false;
 }
 
-export function matchesShellSignal(sig, text) {
+export function matchesShellSignal(sig, text) { text = maskDenyAskRules(text);
   if (!sig.re.test(text)) return false;
   const g = new RegExp(sig.re.source, sig.re.flags.includes('g') ? sig.re.flags : sig.re.flags + 'g');
   let lineStart = -1;
