@@ -55,7 +55,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **A `nofly-ignore` mark covers only the line it governs.** In a pull request
   it counts only together with the line it covered on the base branch, a file
   mark only if the base branch had it in the first five lines, and the same
-  problem on another line of the file is still reported. - **`https://localhost` stays `localhost`.** Only plain-http localhost is rewritten to 127.0.0.1, so TLS names keep matching.
+  problem on another line of the file is still reported. - **`check --changed` includes files git does not track yet.** - **`install-hook` adds a prompt hook for Codex and Gemini CLI**, and the GitHub Action and the `pr --init` workflow now run on Node 22 (Node 20 is past end of life). - **`https://localhost` stays `localhost`.** Only plain-http localhost is rewritten to 127.0.0.1, so TLS names keep matching. - **Deny and ask rules are no longer reported as commands.** `Bash(rm -rf *)` under `permissions.deny` or `permissions.ask` (and excluded-tool lists) names a command that is blocked or gated, not one that runs, so those values are masked before shell scanning. Allow rules and hook commands are still reported.
 
 ### Runtime firewall
 - **An unscreened file write is graded by the file it writes.** With no key,
@@ -699,4 +699,3 @@ Consolidated - these releases shipped between 0.2.0 and 0.3.0:
 - `secrets`, `doctor`, `protect`, `new`, `mcp add`, `why`, `pr` (GitHub PR bot),
   `install-precommit`.
 - `discovery.mjs` machine scan for local AI tooling, runtimes, and exposed keys.
-- 
